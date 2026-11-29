@@ -1,0 +1,29 @@
+{
+  "name": "fullstackopen-part3-phonebook-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "University of Helsinki Full Stack Open Part 3 phonebook application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "mongo": "node mongo.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.11.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@stylistic/eslint-plugin": "^4.2.0",
+    "eslint": "^9.22.0",
+    "globals": "^16.0.0"
+  }
+}
