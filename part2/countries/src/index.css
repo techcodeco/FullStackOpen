@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+input {
+  margin: 0.25rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
