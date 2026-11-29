@@ -2,3 +2,6 @@
 **/dist/
 **/.vite/
 **/*.local
+
+!part3/phonebook-backend/client/dist/
+!part3/phonebook-backend/client/dist/**
