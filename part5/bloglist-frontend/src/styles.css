@@ -1,0 +1,40 @@
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+.app-shell { min-height: 100vh; }
+.app-bar { background: linear-gradient(105deg, #18233d 0%, #29458e 100%) !important; }
+.app-toolbar { gap: 16px; flex-wrap: wrap; }
+.brand-link { color: #fff; text-decoration: none; font-weight: 800; letter-spacing: .02em; }
+.nav-links { display: flex; gap: 4px; }
+.user-actions { margin-left: auto; }
+.logged-user { color: rgba(255,255,255,.9); }
+.page-container { padding-top: 36px; padding-bottom: 32px; }
+.page-panel { padding: clamp(20px, 4vw, 36px); border: 1px solid #e6eaf2; border-radius: 18px !important; min-height: 300px; }
+.surface-card { padding: 24px; border: 1px solid #e6eaf2; border-radius: 14px !important; }
+.login-card { max-width: 480px; }
+.blog-card { border-radius: 12px !important; border-color: #e4e8f0 !important; }
+.blog-card-title { font-weight: 700 !important; }
+.blog-title-link { color: #1d2b4f; text-decoration: none; }
+.blog-title-link:hover { text-decoration: underline; }
+.blog-details { border-top: 1px solid #edf0f5; padding-top: 12px; margin-top: 8px; overflow-wrap: anywhere; }
+.blog-detail { margin-top: 8px; }
+.footer { text-align: center; color: #778198; padding: 24px 0 8px; font-size: .85rem; }
+
+@media (max-width: 680px) {
+  .app-toolbar { padding-top: 10px; padding-bottom: 10px; }
+  .nav-links { order: 3; width: 100%; }
+  .user-actions { margin-left: auto; }
+  .logged-user { display: none; }
+  .page-container { padding-top: 18px; }
+}
