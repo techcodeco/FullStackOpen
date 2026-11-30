@@ -1,10 +1,10 @@
-const Header = ({ course }) => <h1>{course}</h1>
+const Header = ({ course }) => <h1>{course}</h1>;
 
 const Part = ({ part }) => (
   <p>
     {part.name} {part.exercises}
   </p>
-)
+);
 
 const Content = ({ parts }) => (
   <div>
@@ -12,33 +12,32 @@ const Content = ({ parts }) => (
     <Part part={parts[1]} />
     <Part part={parts[2]} />
   </div>
-)
+);
 
 const Total = ({ parts }) => {
-  const total =
-    parts[0].exercises + parts[1].exercises + parts[2].exercises
+  const total = parts[0].exercises + parts[1].exercises + parts[2].exercises;
 
-  return <p>Number of exercises {total}</p>
-}
+  return <p>Number of exercises {total}</p>;
+};
 
 const App = () => {
   const course = {
-    name: 'Half Stack application development',
+    name: "Half Stack application development",
     parts: [
       {
-        name: 'Fundamentals of React',
+        name: "Fundamentals of React",
         exercises: 10,
       },
       {
-        name: 'Using props to pass data',
+        name: "Using props to pass data",
         exercises: 7,
       },
       {
-        name: 'State of a component',
+        name: "State of a component",
         exercises: 14,
       },
     ],
-  }
+  };
 
   return (
     <main className="page-shell">
@@ -48,7 +47,7 @@ const App = () => {
         <Total parts={course.parts} />
       </section>
     </main>
-  )
-}
+  );
+};
 
-export default App
+export default App;
