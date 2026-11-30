@@ -1,0 +1,36 @@
+### Health check
+GET http://localhost:3003/health
+
+### List blogs
+GET http://localhost:3003/api/blogs
+
+### Create user
+POST http://localhost:3003/api/users
+Content-Type: application/json
+
+{
+  "username": "mohammad",
+  "name": "Mohammad",
+  "password": "change-this-password"
+}
+
+### Login (copy the token from the response)
+POST http://localhost:3003/api/login
+Content-Type: application/json
+
+{
+  "username": "mohammad",
+  "password": "change-this-password"
+}
+
+### Create blog (replace TOKEN)
+POST http://localhost:3003/api/blogs
+Content-Type: application/json
+Authorization: Bearer TOKEN
+
+{
+  "title": "Full Stack Open",
+  "author": "University of Helsinki",
+  "url": "https://fullstackopen.com/",
+  "likes": 5
+}

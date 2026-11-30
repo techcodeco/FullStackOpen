@@ -1,0 +1,34 @@
+{
+  "name": "fullstackopen-part4-bloglist-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "University of Helsinki Full Stack Open Part 4 - Blog List backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node index.js",
+    "dev": "cross-env NODE_ENV=development node --watch index.js",
+    "test": "cross-env NODE_ENV=test node --test --test-concurrency=1",
+    "test:helpers": "cross-env NODE_ENV=test node --test tests/list_helper.test.js",
+    "test:api": "cross-env NODE_ENV=test node --test tests/blog_api.test.js",
+    "lint": "eslint ."
+  },
+  "engines": {
+    "node": ">=22.3.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.19.0",
+    "eslint": "^9.19.0",
+    "globals": "^15.14.0",
+    "supertest": "^7.0.0",
+    "cross-env": "^7.0.3"
+  }
+}
